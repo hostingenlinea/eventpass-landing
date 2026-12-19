@@ -22,7 +22,7 @@ export default function Modules() {
         Activá solo los módulos que tu evento necesita. Desde talleres con cupo hasta sorteos en vivo, todo integrado a la misma entrada.
       </p>
 
-      <div style={{ display: "grid", gridTemplateColumns: "repeat(4,1fr)", gap: 16 }} className="mod-grid">
+      <div style={{ display: "grid", gridTemplateColumns: "repeat(5,1fr)", gap: 16 }} className="mod-grid">
         {modules.map(m => (
           <div key={m.title} style={{ background: "var(--card)", border: "1px solid var(--border)", borderRadius: 16, padding: 22 }} className="mod-card">
             <div style={{ width: 36, height: 36, borderRadius: 9, background: "rgba(34,211,238,.07)", border: "1px solid rgba(34,211,238,.16)", display: "flex", alignItems: "center", justifyContent: "center", fontSize: 15, marginBottom: 12 }}>{m.emoji}</div>
