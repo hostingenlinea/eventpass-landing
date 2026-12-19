@@ -5,6 +5,7 @@ import Calculator from "@/components/Calculator";
 import Steps from "@/components/Steps";
 import Payments from "@/components/Payments";
 import Features from "@/components/Features";
+import Modules from "@/components/Modules";
 import Footer from "@/components/Footer";
 
 export default function Home() {
@@ -17,6 +18,7 @@ export default function Home() {
       <Steps />
       <Payments />
       <Features />
+      <Modules />
       <Footer />
     </main>
   );

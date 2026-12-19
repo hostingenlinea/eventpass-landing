@@ -15,6 +15,7 @@ export default function Navbar() {
 
         <nav className="hidden md:flex items-center gap-7" style={{ fontSize: 14, fontWeight: 500 }}>
           <a href="#como-funciona" style={{ color: "var(--muted)", textDecoration: "none" }} className="hover:text-white transition-colors">Cómo funciona</a>
+          <a href="#modulos" style={{ color: "var(--muted)", textDecoration: "none" }} className="hover:text-white transition-colors">Módulos</a>
           <a href="#cobros" style={{ color: "var(--muted)", textDecoration: "none" }} className="hover:text-white transition-colors">Cobros</a>
           <a href="#precios" style={{ color: "var(--muted)", textDecoration: "none" }} className="hover:text-white transition-colors">Precios</a>
         </nav>
